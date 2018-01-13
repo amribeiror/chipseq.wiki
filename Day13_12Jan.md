@@ -16,9 +16,11 @@ The --help flag is an absolute time saver! It is designed to be used by those wh
 Following the instructions above, I used the script to retrieve the known and the _de novo_ motifs using the default parameters.
 
 `PATH=$PATH:mnt/c/homer/bin`
+
 `export PATH=$PATH:homer/bin`
 
 `findMotifsGenome.pl sample1_summits.bed hg38 peakAnalysis -size 200`
+
 `findMotifsGenome.pl sample2_summits.bed hg38 peakAnalysis -size 200`
 
 ![](https://tsugadiversifolia.files.wordpress.com/2017/12/untitled11-e1515807316622.png?w=680)
