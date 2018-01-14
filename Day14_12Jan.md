@@ -48,3 +48,28 @@ Therefore, the final command to run findMotifsGenome.pl for sample1 is (sample2 
 `findMotifsGenome.pl sample1_summits_chr_plus.bed hg38 peakAnalysis -size 200`
 
 ![](https://tsugadiversifolia.files.wordpress.com/2017/12/untitled11-e1515807316622.png?w=680)
+
+**update3**
+I also annotated the peaks with the command:
+
+`perl annotatePeaks.pl sample1_summits_chr_plus.bed hg38 -annStats annotationstats.txt  > annotatedpeaks_sample1.txt`
+
+![](https://tsugadiversifolia.files.wordpress.com/2018/01/untitled_.png?w=680)
+
+From the motif analysis one can conclude that ERbeta binding site are known binding sites to Estrogen Receptor Elements.
+Additionally, the annotation analysis shows that our peaks for sample 1 - 20428 peaks - have the following distribution:
+ 
+* 112 peaks in 5' UTRs (with log2 enrichment of 2.656)
+* 1309 peaks in promotor regions (2.540)
+* 101 peaks in ncRNA regions (1.303)
+* 441 peaks in exons (0.903)
+* 23 peaks in pseudogenes (0.846)
+* 1 84186-bp long peak in miRNA (0.844)
+* 328 peaks in TTS (0.705)
+* 188 peaks in 3' UTRs (0.327)
+* 9403 peaks in intronic regions (0.211)
+* 8522 peaks in intergenic regions (-0.422)
+* 0 peaks in snoRNA (-14.318)
+* 0 peaks in rRNA (-14.318)
+
+
