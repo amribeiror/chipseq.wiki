@@ -16,6 +16,12 @@ Sample2 (summary):
 
 I'll revisit these statistics later on in the project as I want to start with the mapping now.
 
+**edit:** FastQC provides useful stats for nerds like me, namely how many reads there are for the control, sample1 and sample2 (96 694 548 reads in the control, 89 407 039 reads in sample1 and 89 426 482 reads for sample2). Reads are single end and have a sequence length of 50 bp and a GC content of 43% (44% for sample2). Overall, the quality of this data - which refers to ERbeta in MCF.7 cell line (breast cancer cell culture) - is good, having passed in 8 out of 12 tests with no sequences flagged as poor quality. Two of the failed tests refer to the per sequence GC content and overrepresented sequences (see figures below) both of which are due to the presence of Illumina's sequencing adapters. 
+
+
+
+However, after  
+
 ###Q: What are the overrepresented sequences and why are they important?
 
 Overrepresented sequences are present in the two samples and control and corresponds to Illumina's TruSeq indexed adapters used to flank the DNA fragment in the PCR amplification step.
