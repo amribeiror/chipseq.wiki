@@ -39,11 +39,11 @@ I don't understand why can't I do the indexing from a bash command inside the sb
 
 Just canceled the previous job as the STAR indexing has to run via sbatch.
 
-In sbatch I have this command "star --runMode genomeGenerate --genomeDir ref_genome/star_indexed --genomeFastaFiles ref_genome/GRCh38_r90.all.fa --runThreadN 8 --sjdbGTFfile ref_genome/annotations/Homo_sapiens.GRCh38.90.gtf" and I run sbatch via this command "sbatch -A g2017020 -t 2:00:00 -p core -n 8 -o my_job_name.txt sbatch.sh" and get this error: "EXITING because of INPUT ERROR: could not open genomeFastaFile: ref_genome/GRCh38.r90.all.fa". I know the problem is the location of the files but I don't understand in which folder is sbatch located.
+In sbatch I have the command `star --runMode genomeGenerate --genomeDir ref_genome/star_indexed --genomeFastaFiles ref_genome/GRCh38_r90.all.fa --runThreadN 8 --sjdbGTFfile ref_genome/annotations/Homo_sapiens.GRCh38.90.gtf` and I run sbatch via this command `sbatch -A g2017020 -t 2:00:00 -p core -n 8 -o my_job_name.txt sbatch.sh` and get this error: "EXITING because of INPUT ERROR: could not open genomeFastaFile: ref_genome/GRCh38.r90.all.fa". I know the problem is the location of the files but I don't understand in which folder is sbatch located and from which location does the job that I submit actually runs.
 
 **update 4**
 
-I had to compare the directories used in the sbatch script in Lab2 and see how folders are organized in the Rackham cluster to see that I have to add /home/arosa/project/ BEFORE each directory in the command inside the sbatch script.
+I had to compare the directories used in the sbatch script in Lab2 and see how folders are organized in the Rackham cluster to see that I have to add "/home/arosa/project/" BEFORE each directory in the command inside the sbatch script.
 
 ![](https://tsugadiversifolia.files.wordpress.com/2017/12/untitled1-e1512222709800.png)
 
