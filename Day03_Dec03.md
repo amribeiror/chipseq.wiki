@@ -21,11 +21,10 @@ I'll revisit these statistics later on in the project as I want to start with th
 ![](https://tsugadiversifolia.files.wordpress.com/2018/01/untitled-e1516121399822.png)
 ![](https://tsugadiversifolia.files.wordpress.com/2018/01/untitled1-e1516121692714.png)
 
-However, after  
-![](https://tsugadiversifolia.files.wordpress.com/2018/01/untitled2-e1516121879526.png)
-###Q: What are the overrepresented sequences and why are they important?
+Illumina's TruSeq indexed adapters are required for the sequencing to work as their sequence is known and is used to sequence the (unknown) DNA sequence of interest, flanking the DNA fragments in the PCR amplification step. However, as the fragmentation of DNA by sonication generates fragments of randomized length, some of these fragments become too short for the reading length defined on the Illumina sequencing platform (50 bp, in our case) which explains why are Illumina's adapters sequenced in around 6% of our reads. With this in mind, and knowing that these adapters are designed to NOT HAVE any complementarity to any region of the human genome, they will not align nor interfere with the alignment. The loss of information, the actual DNA of interest, is also residual, estimated to be a dozen of bp on the affected reads.
+Nevertheless, we did remove these adapters and, as one can see in the figure below, there were no gains in data quality, on the contrary; when only the adapter sequences are removed, we obtain reads that are down to 20-bp long and fail on the per base sequence content test and worsen on the sequence length distribution. For the replicates in the MCF.7 cell line treated with ERbeta the adapters were not removed.
 
-Overrepresented sequences are present in the two samples and control and corresponds to Illumina's TruSeq indexed adapters used to flank the DNA fragment in the PCR amplification step.
+![](https://tsugadiversifolia.files.wordpress.com/2018/01/untitled2-e1516121879526.png)
 
 **update 2**
 
