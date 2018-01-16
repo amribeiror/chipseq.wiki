@@ -22,7 +22,7 @@ I'll revisit these statistics later on in the project as I want to start with th
 ![](https://tsugadiversifolia.files.wordpress.com/2018/01/untitled1-e1516121692714.png)
 
 However, after  
-
+![](https://tsugadiversifolia.files.wordpress.com/2018/01/untitled2-e1516121879526.png)
 ###Q: What are the overrepresented sequences and why are they important?
 
 Overrepresented sequences are present in the two samples and control and corresponds to Illumina's TruSeq indexed adapters used to flank the DNA fragment in the PCR amplification step.
