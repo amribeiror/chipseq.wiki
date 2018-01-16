@@ -1,1 +1,8 @@
-Seminar 2
+To this day we first prepared a short presentation describing our work so far.
+As explained during the seminar, our main challenges were in deciding which algorithms to use and which parameters we should optimise for; the implementation of the techniques _per si_ is very straightforward.
+
+At the seminar, one of the groups referred they were having problems in aligning their reads with STAR, suggesting that the errors may have been caused by insufficient RAM (STAR is RAM-intensive). Although I had already decided for bowtie2 at this time, I remembered that this might explain why STAR was, apparently, much faster that I anticipated; it might be the case that I was simply not getting any alignment due to lack of RAM (and STAR being suitable for RNA-seq data when we got DNA single-end reads...).
+
+After the seminar, we had a group meeting to decide a common approach for all our samples. In the meeting we decided to use the same (1) human genome version (NCBI's GRC38.p11) and (2) aligner (Bowtie2). Aligning the samples and control reads of the tested cell lines to the same reference genome reduces the variables that may potentially interfere with our findings. This, of course, allows us to compare the findings for ERbeta in the breast cancer and colon cancer cell lines for example. If we had used different algorithms, some of the differences found might have been caused by how the different algorithms performed and not due to any other biological mechanism.
+
+Despite having to align the reads in my samples again to NCBI's GRC38 patch 11 on Bowtie2 (I used Ensembl's GRC38 release 90, which may have some differences to NCBI's version according to several sources), it was still a good learning opportunity to align reads using different aligners and different versions of the human genome.
