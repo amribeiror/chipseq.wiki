@@ -3,7 +3,7 @@ After the seminar, I continued to align the reads from the control and sample1, 
 
 Here are the statistics obtained for each alignment:
 
-**Control:**
+**control:**
 96694548 reads; of these:
   96694548 (100.00%) were unpaired; of these:
     8678972 (8.98%) aligned 0 times
