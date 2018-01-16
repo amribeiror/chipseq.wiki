@@ -2,9 +2,8 @@
 
 Between last entry and today's entry I realigned the control, sample1 and sample2 reads to the indexed genome version (NCBI's all_chr_ref_GRCh38.fa patch 11) that me and my colleagues agreed to use.
 
-    Why using the same version and a single reference genome across all cell lines?
-
-    Aligning the samples and control reads of the tested cell lines to the same reference genome reduces the variables that may potentially interfere with our findings. This allows us to compare our findings.
+### Why using the same version and a single reference genome across all cell lines?
+Aligning the samples and control reads of the tested cell lines to the same reference genome reduces the variables that may potentially interfere with our findings. This allows us to compare our findings.
 
 In addition, Illumina's adapters were removed,  the aligned .BAM files for the control and the two samples were converted to .SAM > .BED and used as input to MACS2 peak finder. MACS2 was run for samples 1 and 2 against control, in the two cases.
 
