@@ -9,8 +9,8 @@ Files are accessible at /proj/sllstore2017067/project6/Andre.
 
 * successfully created a set of folders and files within the working directory, e.g. /data, /ref_genome, /ref_genome/star_indexed, sbatch.sh
 
-* successfully downloaded last version of human reference genome via the UNIX
-`command rsync --copy-links --recursive --times --verbose rsync://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/405/GCA_000001405.26_GRCh38.p11 .`
+* successfully downloaded last version of human reference genome via the UNIX command
+`rsync --copy-links --recursive --times --verbose rsync://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/405/GCA_000001405.26_GRCh38.p11 .`
 
 * Am now indexing the reference genome using STAR via the command
 `STAR --runMode genomeGenerate --genomeDir /ref_genome/star_indexed --genomeFastaFiles /ref_genome/GCA_000001405.26_GRCh38.p11 --runThreadN 2`
