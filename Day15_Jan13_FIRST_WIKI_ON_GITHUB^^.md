@@ -18,3 +18,4 @@ As an alternative approach to MACS, we would like to test HOMER to call the peak
 
 We are now at an advanced phase of the poster preparation.
 A group meeting will be held tomorrow to take the last decisions as a group.
+Our group member Rajitha described us the SeqMiner tool and what we can take from it. SeqMiner is a web-based tool that, among other things, can generate a heatmap with the distribution of reads around chosen genomic regions (as shown in our poster). This is not only a powerful tool for ChIP-seq data interpretation but also a good benchmark of antibody specificity in a ChIP-seq experiment.
