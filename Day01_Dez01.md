@@ -1,6 +1,6 @@
 "Change is the only constant."
 
-The description of my project - which I thought I had in advance one week ago - changed on Monday, 27 Nov and me and the rest of my group are now analyzing ChIP-seq data in cancer patients instead of assembling the genome of a chloroplast.
+The description of my project - which I thought I had in advance one week ago - changed on Monday, 27 Nov and me and the rest of my group are now analyzing ChIP-seq data in cancer cell lines instead of assembling the genome of a chloroplast.
 
 The context of this project is more appealing but one full week went by without full access to the data sets.
 
