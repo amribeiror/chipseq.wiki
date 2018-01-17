@@ -1,0 +1,1 @@
+During the past days I've been mostly reading, interpreting the results obtained so far and writing my thoughts on this lab diary. 
