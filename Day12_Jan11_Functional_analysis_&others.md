@@ -1,0 +1,6 @@
+HOMER outputs a list of genomic regions where our peaks were found.
+Having these positions defined (in a .BED file, for example) one can upload the list to web-based databases such as GREAT or DAVID that provide gene-centric classification to those genomic regions.
+
+One of the tools we used was GREAT. GREAT is accessible [here](http://great.stanford.edu/public/html/index.php) and one can upload directly a .BED file on the correct dialog box to initiate the functional annotation. The downsize of this database is that it is outdated as it is still running on human genome hg19. Nevertheless, we were able to get a statistically significant enrichment in biological processes associated with the two Estrogen Receptors studied. 
+
+DAVID is accessible [here](https://david.ncifcrf.gov/content.jsp?file=screenshot/2d.html) and takes a list of genes as input providing a quick way to functionally classify all the genes in the list. This approach then associates each region (gene) to a biological function, pathway or disease. GALAXY is accessible [here](https://usegalaxy.org/) and provide a set of web-based tools that can be useful when combined but lack  
