@@ -10,13 +10,13 @@ From the preliminary chip.seq data we identified key binding sites regulated by 
 **Data**
 The data consists of raw ChIP-seq data in fastq format for the following sample types:
 
-1. MCF.7 ERα ChIP (2 replicates + control)
-2. MCF.7 ERβ ChIP (2 replicates + control)
-3. SW480 ERβ ChIP (1 replicate + control)
-4. SW620 ERβ ChIP (2 replicates + control)
+1. MCF-7 ERα ChIP (2 replicates + control)
+2. MCF-7 ERβ ChIP (2 replicates + control) (analysed by me)
+3. SW-480 ERβ ChIP (1 replicate + control)
+4. SW-620 ERβ ChIP (2 replicates + control)
 
 **Objectives**
 * Identify DNA binding motifs for ERα and ERβ
 * Compare DNA binding motifs for Estrogen Receptors in the different cell lines
-* 
+* Investigate potential pathways and diseases associated with the genomic regions where Estrogen Receptors bind 
 
