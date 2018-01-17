@@ -11,3 +11,4 @@ To run MACS2 the command is the following:
 `macs2 callpeak -t /proj/sllstore2017067/project6/andre/datasets/sample2/sample2_andre_bw2_mapped.bam -c /proj/sllstore2017067/project6/andre/datasets/control/control_andre_bw2_mapped.bam -f BAM -n sample2 --outdir /proj/sllstore2017067/project6/andre/datasets/callpeaks`
 
 MACS2 accepts several formats as input, one of them being .BAM. This indicates that there was no need to convert the .BAM files to .BED. However, one can visualise the alignments on UCSC Genome Browser which takes a .BED file as input; now that I had the .BED files, I first generated a new output file with the aligned reads in a region of interest - I chose one region of the human genome already identified as a potential binding site for the ERbeta - and visualised on Genome Browser.
+![](https://tsugadiversifolia.files.wordpress.com/2018/01/untitled3-e1516155038154.png)
