@@ -1,0 +1,1 @@
+In these final stages of the project I've been mostly preparing for the poster, digesting information and I'm planning to move my entire lab diary to GitHub as it was my initial plan. Soon!
