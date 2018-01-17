@@ -26,3 +26,6 @@ Here are the statistics obtained for each alignment:
     58594562 (65.52%) aligned exactly 1 time
     22357094 (25.00%) aligned >1 times
 90.52% overall alignment rate
+
+Overall alignment rates are high to very high so I'll proceed with no trimming of the adapter sequences.
+Read explanation on Day3
