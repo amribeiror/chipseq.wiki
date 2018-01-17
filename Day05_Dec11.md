@@ -1,5 +1,5 @@
 To this day we first prepared a short presentation describing our work so far.
-As explained during the seminar, our main challenges were in deciding which algorithms to use and which parameters we should optimise for; the implementation of the techniques _per si_ is very straightforward.
+As explained during the seminar, our main challenges were in deciding which algorithms to use and which parameters we should optimise for; their implementation _per si_ is very straightforward.
 
 At the seminar, one of the groups referred they were having problems in aligning their reads with STAR, suggesting that the errors may have been caused by insufficient RAM (STAR is RAM-intensive). Although I had already decided for bowtie2 at this time, I remembered that this might explain why STAR was, apparently, much faster that I anticipated; it might be the case that I was simply not getting any alignment due to lack of RAM (and STAR being suitable for RNA-seq data when we got DNA single-end reads...).
 
