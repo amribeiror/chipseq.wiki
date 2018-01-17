@@ -1,1 +1,3 @@
-[Pipeline](https://github.com/amribeiror/chipseq/tree/master/scripts)
+[sbatch scripts](https://github.com/amribeiror/chipseq/tree/master/scripts)
+[logs](https://github.com/amribeiror/chipseq/tree/master/logs)
+
