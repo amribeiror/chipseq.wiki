@@ -1,0 +1,2 @@
+A colleague moved the scripts used by HOMER to UPPMAX and therefore I repeated the motif discovery and peak annotation but using now the super computer instead of my 4-GB of RAM quad core toshiba 👍 .
+I used the commands already described in previous entries.
